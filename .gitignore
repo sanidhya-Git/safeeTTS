@@ -1,0 +1,14 @@
+# Ignore markdown file
+no.md
+
+# Ignore Python cache folders
+__pycache__/
+
+# Ignore compiled python files
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore all __init__.py files
+__init__.py
+env 

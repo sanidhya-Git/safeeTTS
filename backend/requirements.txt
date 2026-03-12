@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+torch
+transformers
+accelerate
+sentence-transformers
+faiss-cpu
+langchain
+chromadb
+pydantic
+python-dotenv
+requests
